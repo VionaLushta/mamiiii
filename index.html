@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>Për Mamin ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Mami ❤️</h1>
+    <p>
+      Ky është një mesazh nga Viona ,Velsa dhe Uroni.
+      Kur të jesh gati, shtyp play.
+    </p>
+
+    <button onclick="playAudio()">▶ Play</button>
+
+    <audio id="audio">
+      <source src="voice.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function playAudio() {
+      document.getElementById("audio").play();
+    }
+  </script>
+
+</body>
+</html>
